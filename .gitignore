@@ -1,0 +1,52 @@
+# OpenCode instructions requested to stay local
+AGENTS.md
+
+# Local secrets and TLS credentials
+.env
+.env.*
+!.env.example
+server.crt
+server.key
+*.key
+*.pem
+
+# Runtime databases and local state
+*.db
+*.sqlite
+*.sqlite3
+
+# Python artifacts and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+coverage/
+
+# Logs and package-manager debug files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS, editor, and temporary Office files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+~$*
